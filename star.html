@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Starbucks - Home</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            padding: 15px 40px;
+            box-shadow: 0 2px 5px #dddddd;
+        }
+
+        .logo {
+            color: #006241;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #222222;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        .nav-link:hover {
+            color: #006241;
+        }
+
+        /* Hero section */
+        .hero {
+            background-color: #d4e9e2;
+            padding: 60px 30px;
+        }
+
+        .hero h1 {
+            color: #006241;
+            font-size: 45px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        .hero img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Button */
+        .btn-green {
+            background-color: #006241;
+            color: white;
+            border-radius: 25px;
+            padding: 10px 25px;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        .btn-green:hover {
+            background-color: #004d33;
+            color: white;
+        }
+
+        /* Promotional sections */
+        .promotion {
+            padding: 50px 30px;
+        }
+
+        .promotion img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .promotion h2 {
+            color: #006241;
+            font-weight: bold;
+        }
+
+        .light-green {
+            background-color: #d4e9e2;
+        }
+
+        .cream {
+            background-color: #f2f0eb;
+        }
+
+        /* Footer */
+        footer {
+            padding: 35px;
+            background-color: #f2f0eb;
+            text-align: center;
+        }
+
+        footer a {
+            color: #333333;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        footer a:hover {
+            color: #006241;
+        }
+
+        /* Mobile screen */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .navbar {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white">
+    <div class="container-fluid">
+
+        <a class="navbar-brand logo" href="index.html">
+            Starbucks
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav me-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">
+                        Menu
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#promotions">
+                        Promotions
+                    </a>
+                </li>
+
+            </ul>
+
+            <a href="menu.html" class="btn-green">
+                Explore Menu
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container">
+
+        <div class="row align-items-center">
+ <div class="col-md-6">
+
+                <h1>It's a great day for coffee</h1>
+
+                <p>
+                    Discover your favorite coffee and enjoy
+                    every moment with Starbucks.
+                </p>
+
+                <a href="menu.html" class="btn-green">
+                    Explore our menu
+                </a>
+
+            </div>
+
+            <div class="col-md-6 mt-4 mt-md-0">
+
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+                     alt="A cup of coffee">
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROMOTION 1 -->
+<section class="promotion light-green" id="promotions">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80"
+                     alt="Iced coffee">
+
+            </div>
+
+            <div class="col-md-6 text-center p-4">
+
+                <h2>Make your day refreshing</h2>
+
+                <p>
+                    Enjoy a refreshing iced coffee and
+                    take a relaxing break from your busy day.
+                </p>
+
+                <a href="menu.html" class="btn-green">
+                    View drinks
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROMOTION 2 -->
+<section class="promotion cream">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6 text-center p-4">
+
+                <h2>Good coffee. Good moments.</h2>
+
+                <p>
+                    Share a cup of coffee with friends
+                    and enjoy the little moments in life.
+                </p>
+
+                <a href="menu.html" class="btn-green">
+                    Find your favorite
+                </a>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=80"
+                     alt="Coffee shop">
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROMOTION 3 -->
+<section class="promotion light-green">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=900&q=80"
+                     alt="Coffee beans">
+
+            </div>
+
+            <div class="col-md-6 text-center p-4">
+
+                <h2>Discover the coffee you love</h2>
+
+                <p>
+                    From rich espresso to smooth coffee,
+                    there is something for every coffee lover.
+                </p>
+
+                <a href="menu.html" class="btn-green">
+                    Explore more
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <h4 class="logo">Starbucks</h4>
+
+        <div class="my-3">
+
+            <a href="index.html">Home</a>
+
+            <a href="menu.html">Menu</a>
+
+            <a href="#promotions">Promotions</a>
+
+        </div>
+
+        <hr>
+
+        <p>
+            © 2026 Starbucks Website Project.
+            Created for educational purposes.
+        </p>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
